@@ -1,0 +1,5 @@
+{
+  "name": "TeleForum",
+  "description": "A real-time, Telegram-inspired forum for community discussions and instant messaging.",
+  "requestFramePermissions": []
+}
